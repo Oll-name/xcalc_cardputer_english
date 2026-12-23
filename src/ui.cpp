@@ -1401,7 +1401,7 @@ void handleInput(char ch, Keyboard_Class::KeysState ks, bool isSpecial) {
 }
 
 void Task_TFT(void *pvParameters) {
-    M5Cardputer.Display.setRotation(1);
+    M5Cardputer.Display.setRotation(0);
     M5Cardputer.Display.fillScreen(COLOR_BG);
     sprite.createSprite(M5Cardputer.Display.width(), M5Cardputer.Display.height());
     needRedraw = true;
