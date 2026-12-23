@@ -10,19 +10,19 @@ String punktProbeResult = "";
 uint16_t punktProbeColor = TFT_WHITE;
 
 const char* menuItemsAll[] = {
-    "1. f(x) definieren",
-    "2. g(x) definieren",
-    "3. Schnittpunkte finden",
-    "4. Punktprobe (x,y)",
-    "5. Grad & Koeffizienten",
-    "6. Symmetrie",
-    "7. Extrempunkte",
-    "8. Wendepunkte",
-    "9. Kruemmungsverhalten",
-    "10. Monotonie",
-    "11. Verhalten Unendlichen",
-    "12. Wertetabelle",
-    "13. Graph zeichnen"
+    "1. define f(x)",
+    "2. define g(x)",
+    "3. Intersect Points",
+    "4. Check Point (x,y)",
+    "5. Degree & Coefficients",
+    "6. Symmetry",
+    "7. Turning points",
+    "8. Inflection points",
+    "9. Concavity",
+    "10. Monotonicity",
+    "11. Behavior at Infinity",
+    "12. Value Table",
+    "13. Plot Graph"
 };
 
 int numMenuItems = 2;
